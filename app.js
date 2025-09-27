@@ -1,4 +1,4 @@
-var ramadanStart = new Date("February 2, 2026 00:00:00").getTime();
+var ramadanStart = new Date("February 18, 2026 00:00:00").getTime();
 
 function updateCountdown() {
   var now = new Date().getTime();
@@ -72,3 +72,4 @@ for (var i = 0; i < ramadanCalendar.length; i++) {
       "</td></tr>"
   );
 }
+
